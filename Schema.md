@@ -12,7 +12,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-**`Product`**
+**`Products`**
 
 | column name  | data type| details                   |
 |--------------|----------|---------------------------|
