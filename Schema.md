@@ -31,7 +31,7 @@
 * index on name, unique: true
 * index on nickname
 
-**`Listings**
+**`Listings`**
 
 | column name   | data type | details           |
 |---------------|-----------|-------------------|
@@ -42,3 +42,5 @@
 | condition     | string    | not null          |
 | box_condition | string    | not null          |
 |               |           |                   |
+* index on product_id
+* index on seller_id
