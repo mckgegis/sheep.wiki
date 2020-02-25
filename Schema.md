@@ -12,11 +12,12 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-**`Products`**
+**`Shoes`**
 
 | column name  | data type| details                   |
 |--------------|----------|---------------------------|
 | id           | integer  | not null, primary key     |
+| product_id   | integer  | not null, foreign key     |
 | name         | string   | not null, indexed, unique |
 | description  | string   | not null                  |
 | size         | integer  | not null                  |
@@ -30,6 +31,22 @@
 | material     | string   | not null                  |
 * index on name, unique: true
 * index on nickname
+
+**`Apparel`**
+
+| column name  | data type| details                   |
+|--------------|----------|---------------------------|
+| id           | integer  |not null, primary key      |
+| product_id   | integer  |not null,index foreign key |
+| name         | string   |not null, indexed, unique  |
+| description  | string   |not null                   |
+| size         | integer  |not null                   |
+| color        | string   |not null                   |
+| brand        | string   |not null                   |
+
+* index on product_id, unique: true
+* index on name
+
 
 **`Listings`**
 
