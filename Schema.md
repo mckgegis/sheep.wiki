@@ -11,3 +11,21 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+
+**Product**
+
+| id           | integer  | not null, primary key     |
+|--------------|----------|---------------------------|
+| name         | string   | not null, indexed, unique |
+| description  | string   | not null                  |
+| size         | integer  | not null                  |
+| color        | string   | not null                  |
+| release_date | datetime | not null                  |
+| brand        | string   | not null                  |
+| silhouette   | string   | not null                  |
+| designer     | string   | not null                  |
+| technology   | string   | not null                  |
+| nickname     | string   | not null, indexed         |
+| material     | string   | not null                  |
+* index on name, unique: true
+* index on nickname
