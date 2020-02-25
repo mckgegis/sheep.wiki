@@ -1,7 +1,7 @@
-**Users**
-
-| id              | integer  | not null, primary key     |
+**`Users`**
+| column name     | data type| details                   |
 |-----------------|----------|---------------------------|
+| id              | integer  | not null, primary key     |
 | username        | string   | not null, indexed, unique |
 | email           | string   | not null, indexed, unique |
 | password_digest | string   | not null                  |
@@ -12,10 +12,11 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-**Product**
+**`Product`**
 
-| id           | integer  | not null, primary key     |
+| column name  | data type| details                   |
 |--------------|----------|---------------------------|
+| id           | integer  | not null, primary key     |
 | name         | string   | not null, indexed, unique |
 | description  | string   | not null                  |
 | size         | integer  | not null                  |
@@ -29,3 +30,15 @@
 | material     | string   | not null                  |
 * index on name, unique: true
 * index on nickname
+
+**`Listings**
+
+| column name   | data type | details           |
+|---------------|-----------|-------------------|
+| product_id    | integer   | not null, indexed |
+| seller_id     | integer   | not null, indexed |
+| date_uploaded | datetime  | not null          |
+| price         | integer   | not null          |
+| condition     | string    | not null          |
+| box_condition | string    | not null          |
+|               |           |                   |
