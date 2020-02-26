@@ -63,3 +63,18 @@
 * index on product_id
 * index on seller_id
 
+**`Cart`**
+
+| column name | data type | details           |
+|-------------|-----------|-------------------|
+| id          | integer   | not null, indexed |
+| user_id     | integer   | not null, indexed |
+| listings_id | datetime  | not null          |
+| price       | integer   | not null          |
+| created_at  | datetime  | not null          |
+| updated_at  | datetime  | not null          |
+|             |           |                   |
+|             |           |                   |
+|             |           |                   |
+|             |           |                   |
+|             |           |                   |
