@@ -26,10 +26,8 @@
 | silhouette   | string   | not null                  |
 | designer     | string   | not null                  |
 | technology   | string   | not null                  |
-| nickname     | string   | not null, indexed         |
-| material     | string   | not null                  |
+
 * index on name, unique: true
-* index on nickname
 
 **`Apparel`**
 
