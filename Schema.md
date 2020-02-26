@@ -20,8 +20,7 @@
 | product_id   | integer  | not null, foreign key     |
 | name         | string   | not null, indexed, unique |
 | description  | string   | not null                  |
-| size         | integer  | not null                  |
-| color        | string   | not null                  |
+| colorway     | string   | not null                  |
 | release_date | datetime | not null                  |
 | brand        | string   | not null                  |
 | silhouette   | string   | not null                  |
