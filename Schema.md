@@ -62,3 +62,4 @@
 |               |           |                   |
 * index on product_id
 * index on seller_id
+
