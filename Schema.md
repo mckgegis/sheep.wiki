@@ -56,6 +56,7 @@
 | seller_id     | integer   | not null, indexed |
 | date_uploaded | datetime  | not null          |
 | price         | integer   | not null          |
+| retail price  | integer   | not null          |
 | condition     | string    | not null          |
 | box_condition | string    | not null          |
 |               |           |                   |
