@@ -1,4 +1,4 @@
-entities: {
+``` entities: {
     sneakers: {
       1: {
         id: 1,
@@ -71,3 +71,4 @@ entities: {
     login: ["Incorrect username/password combination"]
   }
 }
+```
