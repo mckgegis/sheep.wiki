@@ -22,7 +22,7 @@
 
 ## **`listings`**
 
-* `GET /api/listings/:listing_id - returns specific listing
+* `GET /api/listings/:listing_id` - returns specific listing
 
 ## **`cart`**
 
