@@ -37,7 +37,6 @@
 | product_id   | integer  |not null,index foreign key |
 | name         | string   |not null, indexed, unique  |
 | description  | string   |not null                   |
-| size         | integer  |not null                   |
 | color        | string   |not null                   |
 | brand        | string   |not null                   |
 
@@ -53,6 +52,7 @@
 | seller_id     | integer   | not null, indexed |
 | date_uploaded | datetime  | not null          |
 | price         | integer   | not null          |
+| size          | integer   | not null          |
 | retail price  | integer   | not null          |
 | condition     | string    | not null          |
 | box_condition | string    | not null          |
