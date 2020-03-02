@@ -1,6 +1,6 @@
 Welcome to the sheep wiki!
 
-[Home](https://github.com/mckgegis/sheep/wiki/Backend-Routes/wiki)
+[Home](https://github.com/mckgegis/sheep/wiki)
 
 [Backend Routes](https://github.com/mckgegis/sheep/wiki/Backend-Routes)
 
