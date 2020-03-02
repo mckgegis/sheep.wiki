@@ -20,6 +20,14 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `LisingIndex`
       * `ListingIndexItem`
 
+* `/cart`
+   * `CartComponent`
+      * `CartIndexComponent`
+
+* `/styles`
+   * `StylesComponent`
+
+
 
 
 
