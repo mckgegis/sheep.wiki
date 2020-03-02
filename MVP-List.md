@@ -10,7 +10,7 @@
 * Each Sneaker's product page will have listings of available sizes and prices
 * All sneakers will be displayed on index page 
 
-**4. Search (03/07/2020, 2 Days) **
+**4. Search (03/07/2020, 2 Days)**
 * Sneakers can be searched by name
 
 **5. Shopping Cart (03/09/2020, 1 Day)**
