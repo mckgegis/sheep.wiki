@@ -28,9 +28,9 @@
 
 * `GET /api/user/:id/cart` - returns all listings in user's cart
 
-* `POST /api/user/:id/cart - adds listing to a user's cart
+* `POST /api/user/:id/cart` - adds listing to a user's cart
 
-* `DELETE /api/user/:id/cart/:listing_id - deletes an individual listing from user's cart
+* `DELETE /api/user/:id/cart/:listing_id` - deletes an individual listing from user's cart
 
 
 
