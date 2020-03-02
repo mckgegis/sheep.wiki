@@ -61,12 +61,12 @@
       22: {
         userID: 8,
         listingID: 42,
+         }
+       }
+     },
+    session: { currentUserId: 8 },
+    errors: {
+      login: ["Incorrect username/password combination"]
       }
     }
-  },
-  session: { currentUserId: 8 },
-  errors: {
-    login: ["Incorrect username/password combination"]
-  }
-}
 ```
