@@ -65,8 +65,6 @@
     }
   },
   session: { currentUserId: 8 },
-  ui: {
-  },
   errors: {
     login: ["Incorrect username/password combination"]
   }
