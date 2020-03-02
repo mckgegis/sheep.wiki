@@ -16,6 +16,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `SignUpComponent`
 
 * `/sneakers/sneakerId`
+   * `SneakerComponent`
+   * `LisingIndex`
+      * `ListingIndexItem`
+
 
 
 
