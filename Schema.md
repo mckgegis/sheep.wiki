@@ -10,9 +10,9 @@
 | session_token   | string   | not null, indexed, unique |
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `username`, unique: true
+* index on `email`, unique: true
+* index on `session_token`, unique: true
 
 **`Sneakers`**
 
@@ -29,22 +29,7 @@
 | designer     | string   | not null                  |
 | technology   | string   | not null                  |
 
-* index on name, unique: true
-
-**`Apparel`**
-
-| column name  | data type| details                   |
-|--------------|----------|---------------------------|
-| id           | integer  |not null, primary key      |
-| product_id   | integer  |not null,index foreign key |
-| name         | string   |not null, indexed, unique  |
-| description  | string   |not null                   |
-| color        | string   |not null                   |
-| brand        | string   |not null                   |
-
-* index on product_id, unique: true
-* index on name
-
+* index on `name`, unique: true
 
 **`Listings`**
 
@@ -59,8 +44,8 @@
 | condition     | string    | not null          |
 | box_condition | string    | not null          |
 |               |           |                   |
-* index on product_id
-* index on seller_id
+* index on `product_id`
+* index on `seller_id`
 
 **`Cart`**
 
@@ -72,8 +57,5 @@
 | price       | integer   | not null          |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
-|             |           |                   |
-|             |           |                   |
-|             |           |                   |
-|             |           |                   |
-|             |           |                   |
+
+
