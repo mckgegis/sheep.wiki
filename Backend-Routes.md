@@ -20,13 +20,7 @@
 
 * `GET /api/sneakers/:id` - retreive specific sneaker
 
-## **`listings`**
-
-* `GET /api/listings/:listing_id` - returns specific listing
-
 ## **`cart`**
-
-* `GET /api/user/:id/cart` - returns all listings in user's cart
 
 * `POST /api/user/:id/cart` - adds listing to a user's cart
 
