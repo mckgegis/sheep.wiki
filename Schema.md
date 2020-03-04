@@ -19,7 +19,6 @@
 | column name  | data type| details                   |
 |--------------|----------|---------------------------|
 | id           | integer  | not null, primary key     |
-| product_id   | integer  | not null, foreign key     |
 | name         | string   | not null, indexed, unique |
 | description  | string   | not null                  |
 | colorway     | string   | not null                  |
@@ -35,7 +34,7 @@
 
 | column name   | data type | details           |
 |---------------|-----------|-------------------|
-| product_id    | integer   | not null, indexed |
+| sneaker_id    | integer   | not null, indexed |
 | seller_id     | integer   | not null, indexed |
 | date_uploaded | datetime  | not null          |
 | price         | integer   | not null          |
@@ -44,7 +43,7 @@
 | condition     | string    | not null          |
 | box_condition | string    | not null          |
 |               |           |                   |
-* index on `product_id`
+* index on `sneaker_id`
 * index on `seller_id`
 
 **`Cart`**
